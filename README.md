@@ -2,119 +2,139 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="gorseller/logo.svg">
-    <img src="gorseller/logo-acik-zemin.svg" alt="Dimcue" height="76">
+    <source media="(prefers-color-scheme: dark)" srcset="images/logo.svg">
+    <img src="images/logo-light.svg" alt="Dimcue" height="76">
   </picture>
 </p>
 
 <p align="center">
-  Bilgisayarındaki ve telefonundaki dizi ve filmleri kendi kalitesinde izle.<br>
-  Dimcue Türkçe altyazısını bulur ve sese oturtur.
+  Watch the shows and movies on your computer and phone in their own quality.<br>
+  Dimcue finds the subtitles in your language and lines them up with the voices.
 </p>
 
 <p align="center">
-  <a href="https://github.com/unsalable/dimcue/releases/latest/download/Dimcue-kurulum.exe">
+  <a href="https://github.com/unsalable/dimcue/releases/latest/download/Dimcue-setup.exe">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="gorseller/indir.svg">
-      <img src="gorseller/indir-acik-zemin.svg" alt="Windows için indir" height="60">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.dmg">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="gorseller/mac.svg">
-      <img src="gorseller/mac-acik-zemin.svg" alt="Mac için indir" height="44">
-    </picture>
-  </a>
-  <a href="https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.ipa">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="gorseller/iphone.svg">
-      <img src="gorseller/iphone-acik-zemin.svg" alt="iPhone için indir" height="44">
-    </picture>
-  </a>
-  <a href="https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.AppImage">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="gorseller/linux.svg">
-      <img src="gorseller/linux-acik-zemin.svg" alt="Linux için indir" height="44">
+      <source media="(prefers-color-scheme: dark)" srcset="images/windows.svg">
+      <img src="images/windows-light.svg" alt="Download for Windows" height="60">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <sub>Ücretsiz. Mac, iPhone ve Linux'ta kurulum biraz farklı, <a href="#kurulum">adımlar aşağıda</a>. <a href="https://github.com/unsalable/dimcue/releases/latest">Bu sürümde neler yeni?</a></sub>
+  <a href="https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.dmg">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="images/mac.svg">
+      <img src="images/mac-light.svg" alt="Download for Mac" height="44">
+    </picture>
+  </a>
+  <a href="https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.ipa">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="images/iphone.svg">
+      <img src="images/iphone-light.svg" alt="Download for iPhone" height="44">
+    </picture>
+  </a>
+  <a href="https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.AppImage">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="images/linux.svg">
+      <img src="images/linux-light.svg" alt="Download for Linux" height="44">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <sub>Free. Setup is a little different on Mac, iPhone, and Linux: <a href="#install">see the steps</a>. <a href="https://github.com/unsalable/dimcue/releases/latest">What's new?</a></sub>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="gorseller/kutuphane.webp" alt="Dimcue kütüphanesi: üstte son izlenen film, altında kaldığın yerden devam edebileceğin filmler" width="100%">
+  <img src="images/library.webp" alt="The Dimcue library: the last movie you watched on top, and the ones you can pick up below it" width="100%">
 </p>
 
-## Altyazıyı sen aramazsın
+## You don't look for subtitles
 
-Bir bölümü açarsın, Dimcue hangi dizinin hangi bölümü olduğunu anlar, birkaç kaynakta birden arar ve sana en uygun altyazıyı getirir. Altyazı kaymışsa konuşma sesine bakıp düzeltir. Türkçesi yoksa İngilizcesini gösterir.
+Open an episode and Dimcue works out which show and which episode it is, asks several sources at once, and brings the subtitles that suit your file best. If they are out of step, it listens to the voices and fixes the timing. Choose a first and a second language, or switch to any other while you watch.
 
 <p align="center">
-  <img src="gorseller/oynatici.webp" alt="Oynatıcıda Türkçe altyazı ve altyazı seçme ekranı" width="100%">
+  <img src="images/player.webp" alt="The player with English subtitles and the list of subtitles that were found" width="100%">
 </p>
 
-## Görünüşü sana kalmış
+## Put them anywhere
 
-Rengini, boyutunu, arka planını ve yüksekliğini seçersin, sonucu anında görürsün.
+Grab the subtitles on screen and drop them where you want them. Scroll over them to change the size. Pick one of the ready-made looks, or choose the font, color, outline, shadow, or box yourself.
 
 <p align="center">
-  <img src="gorseller/altyazi.webp" alt="Altyazı görünümü ayarları: renk, boyut, arka plan ve yükseklik" width="72%">
+  <img src="images/appearance.webp" alt="Yellow subtitles moved to the upper left of the picture, next to the appearance controls" width="100%">
 </p>
 
-## Kurulum
+## Who is that?
+
+Pause, and Backstage shows who is in the scene and who they play. Pick someone to read about them, or to jump to their other scenes. Scenes you haven't watched yet stay hidden, so nothing is spoiled.
+
+<p align="center">
+  <img src="images/backstage.webp" alt="A paused movie with the two actors in the scene listed on the left, with the names of their characters" width="100%">
+</p>
+
+Faces are compared with photos of that title's cast on your own computer. No picture leaves it. You can turn Backstage off in Settings.
+
+## On your TV
+
+Press the cast button in the player to send the movie to a Chromecast or a smart TV on the same network. If the TV can't play the file, Dimcue converts it as you watch, with your subtitles in the picture. On Windows you can also mirror the whole screen.
+
+## In your language
+
+The app speaks English, Turkish, Spanish, French, German, and Portuguese. It asks which one you want the first time you open it. Subtitles can be found in more than 40 languages.
+
+<sub>All of this is in the Windows app. The Mac, iPhone, and Linux apps are still at version 0.3.0: they are in Turkish, and they don't have Backstage, TV playback, or free subtitle placement yet.</sub>
+
+## Install
 
 ### Windows
 
-Windows 11, 64 bit.
+Windows 11, 64-bit.
 
-1. [Dimcue-kurulum.exe](https://github.com/unsalable/dimcue/releases/latest/download/Dimcue-kurulum.exe) dosyasını indirip çalıştır.
-2. Uygulama henüz imzalı olmadığı için Windows uyarı gösterebilir: **Ek bilgi**, sonra **Yine de çalıştır**.
-3. Dizilerinin ve filmlerinin olduğu klasörü seç. Afişler ve altyazılar kendiliğinden gelir.
+1. Download and run [Dimcue-setup.exe](https://github.com/unsalable/dimcue/releases/latest/download/Dimcue-setup.exe).
+2. The app isn't signed yet, so Windows may show a warning: choose **More info**, then **Run anyway**.
+3. Pick your language and the folder with your shows and movies. Posters and subtitles come by themselves.
 
-Sonraki sürümler de kendiliğinden gelir, Dimcue her açılışta yenisi var mı diye bakar.
+New versions come by themselves too. Dimcue checks each time you open it.
 
 ### Mac
 
-macOS 26 ve sonrası, Apple çipli Mac.
+macOS 26 or later, Mac with Apple silicon.
 
-1. [Dimcue.dmg](https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.dmg) dosyasını aç, Dimcue'yu Uygulamalar klasörüne sürükle.
-2. İlk açılışta Mac, uygulamayı doğrulayamadığını söyler. **Sistem Ayarları › Gizlilik ve Güvenlik** sayfasının en altında **Yine de Aç**'a bas.
+1. Open [Dimcue.dmg](https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.dmg) and drag Dimcue to Applications.
+2. The first time, your Mac says it can't verify the app. Go to **System Settings › Privacy & Security**, scroll to the bottom, and choose **Open Anyway**.
 
-Yeni sürüm çıkınca aynı dosyayı indirip eskisinin üstüne sürüklersin.
+For a new version, download the same file and drag it over the old one.
 
 ### iPhone
 
-iOS 26.1 ve sonrası. Dimcue App Store'da yok, kendi Apple hesabınla kurarsın:
+iOS 26.1 or later. Dimcue isn't on the App Store; you install it with your own Apple Account:
 
-1. [Dimcue.ipa](https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.ipa) dosyasını bilgisayarına indir.
-2. Telefonu kabloyla bağla, dosyayı [Sideloadly](https://sideloadly.io) ile telefona yükle. Apple hesabını sorar.
-3. Telefonda **Ayarlar › Genel › VPN ve Aygıt Yönetimi**'nden hesabına güven, **Ayarlar › Gizlilik ve Güvenlik › Geliştirici Modu**'nu aç.
+1. Download [Dimcue.ipa](https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.ipa) to your computer.
+2. Connect the phone with a cable and install the file with [Sideloadly](https://sideloadly.io). It asks for your Apple Account.
+3. On the phone, trust your account in **Settings › General › VPN & Device Management**, and turn on **Settings › Privacy & Security › Developer Mode**.
 
-Videolarını Dosyalar uygulamasındaki Dimcue klasörüne koyabilir ya da bir klasör veya takılı bir disk seçebilirsin. Ücretsiz Apple hesabıyla kurulan uygulama 7 gün açılır, sonra aynı yolla yeniden yüklersin.
+Put your videos in the Dimcue folder in the Files app, or choose a folder or a connected drive. With a free Apple Account the app opens for 7 days; after that, install it again the same way.
 
 ### Linux
 
-64 bit. Ubuntu 24.04, Debian 13, Fedora 40 ve daha yenileri.
+64-bit. Ubuntu 24.04, Debian 13, Fedora 40, and later.
 
-- **Her dağıtımda:** [Dimcue.AppImage](https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.AppImage) dosyasını indir, `chmod +x Dimcue.AppImage` ile çalıştırılabilir yap ve aç. Bu sürüm kendini günceller.
-- **Ubuntu, Debian, Mint:** [Dimcue.deb](https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.deb) indir, `sudo apt install ./Dimcue.deb` ile kur.
-- **Fedora:** [Dimcue.rpm](https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.rpm) indir, `sudo dnf install ./Dimcue.rpm` ile kur.
+- **Any distribution:** download [Dimcue.AppImage](https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.AppImage), make it executable with `chmod +x Dimcue.AppImage`, and open it. This one updates itself.
+- **Ubuntu, Debian, Mint:** download [Dimcue.deb](https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.deb) and run `sudo apt install ./Dimcue.deb`.
+- **Fedora:** download [Dimcue.rpm](https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.rpm) and run `sudo dnf install ./Dimcue.rpm`.
 
-Paketle kurulan Dimcue kendini güncellemez, yeni sürümü aynı yolla kurarsın.
+The packages don't update themselves; install new versions the same way.
 
-## Bilmen gerekenler
+## Good to know
 
-- **Hangi dosyaları açar?** MKV, MP4, MOV, AVI, WebM, TS, WMV ve fazlası. H.264, H.265, AV1, VP9; Dolby, DTS ve FLAC ses. Görüntüyü yeniden sıkıştırmaz, ekran kartınla oynatır.
-- **Film ya da dizi içerir mi?** Hayır. Dimcue yalnızca cihazındaki dosyaları oynatır, hiçbir şey barındırmaz ve indirmez.
-- **Dışarıya ne gönderir?** Altyazı ararken dosyanın adını, boyutunu ve kısa özetini açık olan altyazı kaynaklarına gönderir. Kaynakları Ayarlar'dan kapatabilirsin.
+- **Which files does it open?** MKV, MP4, MOV, AVI, WebM, TS, WMV, and more. H.264, H.265, AV1, VP9; Dolby, DTS, and FLAC audio. On your computer nothing is compressed again; your graphics card does the work.
+- **Does it come with movies or shows?** No. Dimcue only plays the files on your device. It doesn't host or download any.
+- **What does it send out?** To find subtitles, it sends the name, size, and a short fingerprint of the file to the subtitle sources that are on. For posters and cast it asks Cinemeta, TVmaze, Wikidata, and Wikipedia about the title. You can turn sources and Backstage off in Settings.
 
 <br>
 
-<sub>Dimcue kapalı kaynaktır. İçindeki açık kaynak çalışmaların lisansları her sürümdeki <code>Lisanslar.txt</code> dosyasındadır. Mac ve iPhone sürümünde video motoru uygulamanın içine gömülüdür; Dimcue'yu değiştirilmiş bir video motoruyla yeniden bağlamak için gereken nesne dosyalarını, LGPL'nin istediği gibi, isteyen herkese veririz: bir konu (issue) açman yeter. Ekran görüntülerindeki filmler Blender Foundation'ın açık filmleridir: <a href="https://studio.blender.org/films/sintel/">Sintel</a>, <a href="https://studio.blender.org/films/tears-of-steel/">Tears of Steel</a> ve <a href="https://studio.blender.org/films/big-buck-bunny/">Big Buck Bunny</a> (CC BY 3.0), <a href="https://commons.wikimedia.org/wiki/File:SpringOpenMovie-aplha.jpg">Spring</a> (CC BY-SA 4.0).</sub>
+<sub>Dimcue is closed source. The licenses of the open source works in it are in the licenses file of each release. In the Mac and iPhone versions the video engine is built into the app; as the LGPL asks, we give anyone who wants it the object files needed to relink Dimcue with a modified engine: just open an issue. The films in the screenshots are the Blender Foundation's open movies <a href="https://studio.blender.org/films/sintel/">Sintel</a>, <a href="https://studio.blender.org/films/tears-of-steel/">Tears of Steel</a>, and <a href="https://studio.blender.org/films/big-buck-bunny/">Big Buck Bunny</a> (CC BY 3.0), <a href="https://commons.wikimedia.org/wiki/File:SpringOpenMovie-aplha.jpg">Spring</a> (CC BY-SA 4.0), and <a href="https://commons.wikimedia.org/wiki/File:Cary_Grant_and_Audrey_Hepburn_in_Charade_2.jpg">Charade</a> (1963, public domain). The photos of the actors are from Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Cary-grant-lead.jpg">Cary Grant</a> and <a href="https://commons.wikimedia.org/wiki/File:Audrey_Hepburn_in_1966.jpg">Audrey Hepburn</a> (Anefo, CC BY-SA 3.0 NL).</sub>
