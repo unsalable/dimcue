@@ -22,19 +22,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.dmg">
+  <a href="https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.dmg">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/mac.svg">
       <img src="images/mac-light.svg" alt="Download for Mac" height="44">
     </picture>
   </a>
-  <a href="https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.ipa">
+  <a href="https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.ipa">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/iphone.svg">
       <img src="images/iphone-light.svg" alt="Download for iPhone" height="44">
     </picture>
   </a>
-  <a href="https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.AppImage">
+  <a href="https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.AppImage">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/linux.svg">
       <img src="images/linux-light.svg" alt="Download for Linux" height="44">
@@ -60,12 +60,12 @@ Open an episode and Dimcue works out which show and which episode it is, asks se
   <img src="images/player.webp" alt="The player with English subtitles and the list of subtitles that were found" width="100%">
 </p>
 
-## Put them anywhere
+## Make them yours
 
-Grab the subtitles on screen and drop them where you want them. Scroll over them to change the size. Pick one of the ready-made looks, or choose the font, color, outline, shadow, or box yourself.
+Move the subtitles in the preview and pull their sides to change the size. Choose the font, the color, the outline, a shadow, or a box behind the text.
 
 <p align="center">
-  <img src="images/appearance.webp" alt="Yellow subtitles moved to the upper left of the picture, next to the appearance controls" width="100%">
+  <img src="images/appearance.webp" alt="The subtitle appearance settings: yellow subtitles on a preview of the movie, with color, size, and font below" width="100%">
 </p>
 
 ## Who is that?
@@ -78,15 +78,19 @@ Pause, and Backstage shows who is in the scene and who they play. Pick someone t
 
 Faces are compared with photos of that title's cast on your own computer. No picture leaves it. You can turn Backstage off in Settings.
 
+## Keep it in the corner
+
+Press **P**, and the movie shrinks into a small window that stays on top while you do something else.
+
 ## On your TV
 
-Press the cast button in the player to send the movie to a Chromecast or a smart TV on the same network. If the TV can't play the file, Dimcue converts it as you watch, with your subtitles in the picture. On Windows you can also mirror the whole screen.
+Press the cast button in the player to send the movie to a Chromecast or a smart TV on the same network. On Windows, if the TV can't play the file, Dimcue converts it as you watch, with your subtitles in the picture. You can also mirror the whole screen there.
 
 ## In your language
 
 The app speaks English, Turkish, Spanish, French, German, and Portuguese. It asks which one you want the first time you open it. Subtitles can be found in more than 40 languages.
 
-<sub>All of this is in the Windows app. The Mac, iPhone, and Linux apps are still at version 0.3.0: they are in Turkish, and they don't have Backstage, TV playback, or free subtitle placement yet.</sub>
+<sub>The Windows and Linux apps have all of this. The Mac and iPhone apps have Backstage and the subtitle settings; they are in Turkish for now, and don't have TV playback or the mini player yet.</sub>
 
 ## Install
 
@@ -104,7 +108,7 @@ New versions come by themselves too. Dimcue checks each time you open it.
 
 macOS 26 or later, Mac with Apple silicon.
 
-1. Open [Dimcue.dmg](https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.dmg) and drag Dimcue to Applications.
+1. Open [Dimcue.dmg](https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.dmg) and drag Dimcue to Applications.
 2. The first time, your Mac says it can't verify the app. Go to **System Settings › Privacy & Security**, scroll to the bottom, and choose **Open Anyway**.
 
 For a new version, download the same file and drag it over the old one.
@@ -113,7 +117,7 @@ For a new version, download the same file and drag it over the old one.
 
 iOS 26.1 or later. Dimcue isn't on the App Store; you install it with your own Apple Account:
 
-1. Download [Dimcue.ipa](https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.ipa) to your computer.
+1. Download [Dimcue.ipa](https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.ipa) to your computer.
 2. Connect the phone with a cable and install the file with [Sideloadly](https://sideloadly.io). It asks for your Apple Account.
 3. On the phone, trust your account in **Settings › General › VPN & Device Management**, and turn on **Settings › Privacy & Security › Developer Mode**.
 
@@ -123,9 +127,9 @@ Put your videos in the Dimcue folder in the Files app, or choose a folder or a c
 
 64-bit. Ubuntu 24.04, Debian 13, Fedora 40, and later.
 
-- **Any distribution:** download [Dimcue.AppImage](https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.AppImage), make it executable with `chmod +x Dimcue.AppImage`, and open it. This one updates itself.
-- **Ubuntu, Debian, Mint:** download [Dimcue.deb](https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.deb) and run `sudo apt install ./Dimcue.deb`.
-- **Fedora:** download [Dimcue.rpm](https://github.com/unsalable/dimcue/releases/download/v0.3.0/Dimcue.rpm) and run `sudo dnf install ./Dimcue.rpm`.
+- **Any distribution:** download [Dimcue.AppImage](https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.AppImage), make it executable with `chmod +x Dimcue.AppImage`, and open it. This one updates itself.
+- **Ubuntu, Debian, Mint:** download [Dimcue.deb](https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.deb) and run `sudo apt install ./Dimcue.deb`.
+- **Fedora:** download [Dimcue.rpm](https://github.com/unsalable/dimcue/releases/latest/download/Dimcue.rpm) and run `sudo dnf install ./Dimcue.rpm`.
 
 The packages don't update themselves; install new versions the same way.
 
@@ -133,7 +137,7 @@ The packages don't update themselves; install new versions the same way.
 
 - **Which files does it open?** MKV, MP4, MOV, AVI, WebM, TS, WMV, and more. H.264, H.265, AV1, VP9; Dolby, DTS, and FLAC audio. On your computer nothing is compressed again; your graphics card does the work.
 - **Does it come with movies or shows?** No. Dimcue only plays the files on your device. It doesn't host or download any.
-- **What does it send out?** To find subtitles, it sends the name, size, and a short fingerprint of the file to the subtitle sources that are on. For posters and cast it asks Cinemeta, TVmaze, Wikidata, and Wikipedia about the title. You can turn sources and Backstage off in Settings.
+- **What does it send out?** To find subtitles, it sends the name, size, and a short fingerprint of the file to the subtitle sources that are on. For posters and cast it asks Cinemeta, TVmaze, Wikidata, and Wikipedia about the title. If you add your own TMDB or ACRCloud key, it asks them too; ACRCloud gets 12 seconds of sound, only when you ask for the name of a song. You can turn sources and Backstage off in Settings.
 
 <br>
 
